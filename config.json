@@ -1,0 +1,20 @@
+{
+    "database": {
+        "dialect": "sqlite",
+        "storage": "./database.sqlite",
+        "host": "localhost",
+        "port": 3306,
+        "user": "root",
+        "password": "",
+        "database": "node-mysql-signup-verification"
+    },
+    "mailConfig": {
+        "host": "smtp.ethereal.email",
+        "port": 587,
+        "auth": {
+            "user": "your-ethereal-user",
+            "pass": "your-ethereal-pass"
+        }
+    },
+    "secret": "THIS IS A USED TO SIGN AND VERIFY JWT TOKENS, REPLACE IT WITH YOUR OWN SECRET, IT CAN BE ANY STRING"
+}
